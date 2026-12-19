@@ -1,0 +1,16 @@
+# Java build output
+bin/
+build/
+*.class
+
+# IDE metadata
+.metadata/
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local configuration and secrets
+.env
+*.local.properties
